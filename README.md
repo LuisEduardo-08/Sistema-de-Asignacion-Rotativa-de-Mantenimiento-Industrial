@@ -10,40 +10,30 @@ Proyecto 09 · C# Windows Forms
 
 ## Descripción
 
-Programa que reparte órdenes de mantenimiento entre técnicos por turnos, usando una **lista circular** hecha desde cero.
+Programa que va a repartir órdenes de mantenimiento entre técnicos por turnos, usando una **lista circular** hecha desde cero.
 Cada orden nueva se le asigna al técnico en turno y el turno pasa al siguiente. Después del último técnico, se regresa al primero.
 
-## Qué hace
+## Qué va a hacer
 
 - Agregar y retirar técnicos.
 - Asignar órdenes preventivas o correctivas por turnos.
 - Mostrar la ronda de técnicos en un dibujo circular.
-- Comparar la lista propia contra `Queue` y `LinkedList` de .NET.
+- Comparar nuestra lista con otras que ya existen.
 
 ## Tecnologías
 
-C# · .NET 8 · Windows Forms · Visual Studio 2026
+C# · .NET 10 · Windows Forms · Visual Studio 2026
 
-## Estructura del proyecto
+## Discusión del equipo
 
-- Dominio
-- Contratos
-- Estructuras
-- Adaptadores
-- Modelos
-- Repositorios
-- Servicios
-- Presentación
-- Recursos
+Esta semana el equipo está platicando cómo resolver la problemática 09. Todavía no se programa.
 
-## Avance
-
-| Día | Fecha | Avance | Estado |
+| Día | Fecha | Tema | Estado |
 |---|---|---|---|
-| 1 | 24 nov | README | Listo |
-| 2 | 25 nov | Proyecto base y clases del dominio (Tecnico y órdenes) | Pendiente |
-| 3 | 26 nov | Lista circular propia y comparación con Queue y LinkedList | Pendiente |
-| 4 | 27 nov | Repositorio, servicio de asignación y colores del tema | Pendiente |
-| 5 | 28 nov | Pruebas de rendimiento (benchmark) | Pendiente |
-| 6 | 29 nov | Formulario y dibujo de la ronda circular | Pendiente |
-| 7 | 30 nov | Eventos del formulario y versión final | Pendiente |
+| 1 | 24 nov | README del proyecto | Listo |
+| 2 | 25 nov | ¿Qué pide la problemática 09? | Listo |
+| 3 | 26 nov | ¿Cómo vamos a guardar a los técnicos? | Listo |
+| 4 | 27 nov | ¿Qué datos vamos a usar? | Pendiente |
+| 5 | 28 nov | ¿Cómo se va a ver la ventana? | Pendiente |
+| 6 | 29 nov | ¿Cómo vamos a probarla? | Pendiente |
+| 7 | 30 nov | Nuestra solución | Pendiente |
