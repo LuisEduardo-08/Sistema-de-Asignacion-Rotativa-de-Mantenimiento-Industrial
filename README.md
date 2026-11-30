@@ -35,5 +35,5 @@ Esta semana el equipo está platicando cómo resolver la problemática 09. Todav
 | 3 | 26 nov | ¿Cómo vamos a guardar a los técnicos? | Listo |
 | 4 | 27 nov | ¿Qué datos vamos a usar? |Listo|
 | 5 | 28 nov | ¿Cómo se va a ver la ventana? | Listo |
-| 6 | 29 nov | ¿Cómo vamos a probarla? | Pendiente |
+| 6 | 29 nov | ¿Cómo vamos a probarla? | Listo |
 | 7 | 30 nov | Nuestra solución | Pendiente |
