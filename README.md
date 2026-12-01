@@ -26,7 +26,7 @@ C# · .NET 10 · Windows Forms · Visual Studio 2026
 
 ## Discusión del equipo
 
-Esta semana el equipo está platicando cómo resolver la problemática 09. Todavía no se programa.
+Esta semana se platicó en equipo cómo resolver la problemática 09. Todavía no se programa.
 
 | Día | Fecha | Tema | Estado |
 |---|---|---|---|
@@ -36,4 +36,4 @@ Esta semana el equipo está platicando cómo resolver la problemática 09. Todav
 | 4 | 27 nov | ¿Qué datos vamos a usar? |Listo|
 | 5 | 28 nov | ¿Cómo se va a ver la ventana? | Listo |
 | 6 | 29 nov | ¿Cómo vamos a probarla? | Listo |
-| 7 | 30 nov | Nuestra solución | Pendiente |
+| 7 | 30 nov | Nuestra solución | Listo |
